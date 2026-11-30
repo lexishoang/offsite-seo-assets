@@ -5,19 +5,21 @@
 - self-hosted trello alternative (hashnode) | open source notion alternative (hashnode) | gdpr compliant collaboration tools (hashnode)
 - week 23/11: confluence alternative self-hosted (devto) | self-hosted file sharing with expiring links (devto) | microsoft teams alternative self-hosted / european (medium) | client portal software for agencies (medium) | clickup alternative open source (hashnode)
 - Quora week 23/11: employee offboarding / revoke SaaS access | dropbox alternative for privacy | google drive alternative EU | basecamp alternative self-hosted | lark alternative EU
+- week 30/11: asana alternative open source (devto) | jira alternative for small teams (devto) | monday.com alternative self-hosted (hashnode) | external collaboration guest access (hashnode) | wetransfer alternative for business (medium)
+- Quora week 30/11: slack vs drive for project files | tool sprawl / SaaS apps for a 20-person team | US CLOUD Act and European companies | share files with clients securely | box alternative europe
 ## Next (unused)
-- slack vs drive: where should project files live
 - sovereign cloud / data sovereignty for SMEs
-- tool sprawl: how many SaaS apps does a 20-person team need
 - open source team chat with file threads
 - how to migrate from google workspace step by step
-- asana alternative open source
-- monday.com alternative self-hosted
-- jira alternative for small teams (non-engineering)
-- wetransfer alternative for business / secure large file transfer
-- box alternative europe
 - mattermost vs rocket.chat vs alternatives
-- how to share files with clients securely (agencies, freelancers)
 - miro / whiteboard-free remote collaboration stack for small teams
-- us cloud act and european companies: what it means for your files
-- external collaboration: guest access in slack, teams and alternatives
+- dropbox business alternative self-hosted (sync + sharing for 10–50 people)
+- airtable alternative open source
+- linear vs plane vs jira for startups
+- google meet / zoom alternative for client calls inside the workspace
+- slack alternative for agencies working with clients
+- document management for small businesses (versions, permissions, retention)
+- how to run a client project without email attachments
+- data residency for startups selling to EU enterprises
+- open source intranet / team hub for SMEs
+- proton vs tresorit vs self-hosted for business files
